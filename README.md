@@ -17,7 +17,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 2nd-year Software Engineering student at **University of Westminster**  
+- 🎓 3rd-year Software Engineering student at **University of Westminster**  
 - 🌐 Passionate about **Web Development**  
 - ⚡ Currently learning **React.js** and **Next.js**  
 - 🤝 Eager to collaborate on **open-source web projects**  
