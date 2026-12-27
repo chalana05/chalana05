@@ -28,12 +28,3 @@
 ......................:  @@    .........
 .......................  @@@   :........
 </pre>
-
-## 🐍 Contribution snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake.svg" alt="Contribution snake animation" />
-  </picture>
-</div>
