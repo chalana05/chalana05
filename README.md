@@ -10,6 +10,15 @@
 
 </div>
 
+<p align="center">
+  <a href="#-about-me">About</a> •
+  <a href="#️-tech-stack">Tech Stack</a> •
+  <a href="#-featured-project">Project</a> •
+  <a href="#-github-activity">Activity</a> •
+  <a href="#-contribution-snake">Snake</a> •
+  <a href="#-lets-connect">Connect</a>
+</p>
+
 ## 👋 About me
 
 ```js
@@ -45,10 +54,32 @@ My portfolio, built with **React.js**: a clean, fully responsive site with smoot
 
 <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" width="100%" alt="GitHub profile summary" />
+
+
+
+</div>
+
+## 🐍 Contribution snake
+
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake.svg" alt="Contribution snake animation" />
 </picture>
+
+</div>
+
+## 📫 Let's connect
+
+Have an open-source idea or a web project? I'd love to hear from you.
+
+- 🌐 **Portfolio:** [chalana.info](https://chalana.info)
+- 💼 **LinkedIn:** [Chalana Sayuranga](https://www.linkedin.com/in/chalana-sayuranga-58bb4b2b4/)
+- ✉️ **Email:** [sayurangachalana@gmail.com](mailto:sayurangachalana@gmail.com)
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:4f46e5,100:0f172a&height=120&section=footer" width="100%" alt="" />
 
