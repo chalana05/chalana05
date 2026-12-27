@@ -1,33 +1,59 @@
+<table>
+<tr>
+<td>
 <pre>
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⠐⠀⠀⠀⢀⠀⢀⠀⡀⠄⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   chalana@sayuranga ----------------------------------
-⠀⠀⠀⠀⠀⠀⠔⠀⠠⠐⠀⠄⠂⠈⡀⠡⠀⠄⠠⠀⠠⠀⡀⠈⢀⢀⠀⠀⠀⠀⠀⠀⠀⠀   . Role: ................ Software Eng. Undergraduate
-⠀⠀⠀⠄⠁⡀⠄⠂⢁⠐⠀⠄⠂⢁⠠⠂⠐⠈⡀⢈⠠⠀⠄⠌⠀⢀⠀⢀⠀⠀⠀⠀⠀⠀   . Uni: ................... University of Westminster
-⠀⠀⡀⠐⠀⠄⠂⢁⠠⠀⠁⠠⠐⠀⢀⠐⠈⠀⠄⠂⠀⠂⠐⠀⢁⠠⠐⠀⠀⠂⠀⠀⠀⠀   . Host: .................................. Sri Lanka
-⠀⠂⠀⠄⠁⡀⠂⡀⠄⠀⡁⠠⠐⠈⠀⡀⢄⣁⣠⠀⡁⢈⢄⣈⢀⠀⠠⠀⢁⠐⠀⠀⠀⠀   . IDE: ..................................... VS Code
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⠐⠀⠀⠀⢀⠀⢀⠀⡀⠄⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠔⠀⠠⠐⠀⠄⠂⠈⡀⠡⠀⠄⠠⠀⠠⠀⡀⠈⢀⢀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠄⠁⡀⠄⠂⢁⠐⠀⠄⠂⢁⠠⠂⠐⠈⡀⢈⠠⠀⠄⠌⠀⢀⠀⢀⠀⠀⠀⠀⠀⠀
+⠀⠀⡀⠐⠀⠄⠂⢁⠠⠀⠁⠠⠐⠀⢀⠐⠈⠀⠄⠂⠀⠂⠐⠀⢁⠠⠐⠀⠀⠂⠀⠀⠀⠀
+⠀⠂⠀⠄⠁⡀⠂⡀⠄⠀⡁⠠⠐⠈⠀⡀⢄⣁⣠⠀⡁⢈⢄⣈⢀⠀⠠⠀⢁⠐⠀⠀⠀⠀
 ⠀⠄⠂⠀⠂⠀⠄⠀⠄⠂⡄⠂⢂⠦⡢⢂⣄⡈⢿⡯⠐⠀⡁⡍⣂⡈⢰⡀⠄⢸⠀⠀⠀⠀
-⠀⠈⠀⠁⢈⠀⠄⠁⡀⠂⠈⠉⠔⢽⣳⣧⣝⣗⠮⡓⠄⣲⣿⣿⢿⢷⣶⣽⠀⢀⠀⠀⠀⠀   . Languages.Code: ......... JavaScript, Java, Python
-⠀⠀⠀⡁⠀⠄⠐⢐⣤⣶⣷⣲⡑⡁⡙⢜⢾⣿⢯⡲⡡⣆⣀⣄⣦⣄⡿⣿⡎⠀⢀⡄⠀⠀   . Languages.Web: ......................... HTML, CSS
-⠀⠀⠠⠀⠂⠐⡀⡾⠍⠃⡉⣄⣺⢦⢜⢎⠸⣿⣷⣍⢻⣾⣾⣾⣺⣿⣻⣯⣻⡀⣿⣧⠀⠀   . Frontend: ............... React, Next.js, Tailwind
-⠀⠀⠀⠁⠀⡁⠠⡻⣵⣬⣭⣷⣷⣿⣿⡁⣎⣷⣿⣿⡷⢾⣻⣿⣿⣿⣿⣿⣾⡂⠿⣻⠀⠀   . Backend: ................................. Node.js
-⠀⠀⠀⢐⢀⠠⠀⠝⡜⡾⣿⣿⣿⣿⣿⣌⣛⢥⢭⣹⢖⢗⢾⢻⠻⡛⢯⣯⢧⡃⣾⠍⠀⠀   . Database: ......................... MySQL, MongoDB
-⠀⠀⠀⠀⢻⢽⣆⠈⢎⢯⢯⣟⢿⡿⠻⡫⡯⠾⡺⣞⣻⣽⣭⡯⢉⣴⣾⣯⢳⢂⠉⠀⠀⠀   . Tools: ........................ Git, GitHub, Figma
+⠀⠈⠀⠁⢈⠀⠄⠁⡀⠂⠈⠉⠔⢽⣳⣧⣝⣗⠮⡓⠄⣲⣿⣿⢿⢷⣶⣽⠀⢀⠀⠀⠀⠀
+⠀⠀⠀⡁⠀⠄⠐⢐⣤⣶⣷⣲⡑⡁⡙⢜⢾⣿⢯⡲⡡⣆⣀⣄⣦⣄⡿⣿⡎⠀⢀⡄⠀⠀
+⠀⠀⠠⠀⠂⠐⡀⡾⠍⠃⡉⣄⣺⢦⢜⢎⠸⣿⣷⣍⢻⣾⣾⣾⣺⣿⣻⣯⣻⡀⣿⣧⠀⠀
+⠀⠀⠀⠁⠀⡁⠠⡻⣵⣬⣭⣷⣷⣿⣿⡁⣎⣷⣿⣿⡷⢾⣻⣿⣿⣿⣿⣿⣾⡂⠿⣻⠀⠀
+⠀⠀⠀⢐⢀⠠⠀⠝⡜⡾⣿⣿⣿⣿⣿⣌⣛⢥⢭⣹⢖⢗⢾⢻⠻⡛⢯⣯⢧⡃⣾⠍⠀⠀
+⠀⠀⠀⠀⢻⢽⣆⠈⢎⢯⢯⣟⢿⡿⠻⡫⡯⠾⡺⣞⣻⣽⣭⡯⢉⣴⣾⣯⢳⢂⠉⠀⠀⠀
 ⠀⠀⠀⠀⠀⠘⠙⢇⠄⠊⢧⡳⢽⣦⣮⣐⡚⠫⢿⣿⣿⣿⣾⣮⣾⣟⣿⢕⠽⠐⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠐⠑⠠⠁⠝⢆⠛⣿⣟⢟⣿⣳⣵⣧⣷⣷⣿⣷⢷⢯⠪⡣⢅⠀⠀⠀⠀   . Learning: ...................... React.js, Next.js
+⠀⠀⠀⠀⠀⠀⠀⠐⠑⠠⠁⠝⢆⠛⣿⣟⢟⣿⣳⣵⣧⣷⣷⣿⣷⢷⢯⠪⡣⢅⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠌⠈⠃⠆⡙⠷⣻⣯⣿⣿⣿⡿⠿⠛⢋⢔⢼⣞⢕⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠈⡆⣆⣄⢄⢀⢈⢈⢁⢄⣄⣴⣾⣳⢱⡿⣯⡣⡂⠀⠀⠀   - Contact ------------------------------------------
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠕⠈⠎⣞⣿⣽⣎⡎⡾⣿⣿⣯⣿⣿⢆⣟⣿⣪⢢⠀⠀⠀   . Portfolio: .......................... <a href="https://chalana.info">chalana.info</a>
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠈⠀⠂⠄⠑⠨⡪⢾⣗⣯⡫⣏⣯⡻⡿⣏⢧⢯⣷⢟⠄⡆⢀⠂   . LinkedIn: ...................... <a href="https://www.linkedin.com/in/chalana-sayuranga-58bb4b2b4/">chalana-sayuranga</a>
-⠀⠀⠀⠀⠀⢀⠀⠂⡈⢀⠀⡁⠄⠂⠀⠀⠈⠳⣝⡯⣿⣺⢾⣽⣾⣽⡷⣿⣟⢕⠁⣷⠀⠀   . Email: ................ <a href="mailto:sayurangachalana@gmail.com">sayurangachalana@gmail.com</a>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠈⡆⣆⣄⢄⢀⢈⢈⢁⢄⣄⣴⣾⣳⢱⡿⣯⡣⡂⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠕⠈⠎⣞⣿⣽⣎⡎⡾⣿⣿⣯⣿⣿⢆⣟⣿⣪⢢⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠈⠀⠂⠄⠑⠨⡪⢾⣗⣯⡫⣏⣯⡻⡿⣏⢧⢯⣷⢟⠄⡆⢀⠂
+⠀⠀⠀⠀⠀⢀⠀⠂⡈⢀⠀⡁⠄⠂⠀⠀⠈⠳⣝⡯⣿⣺⢾⣽⣾⣽⡷⣿⣟⢕⠁⣷⠀⠀
 ⠀⠁⠀⠄⠂⠀⠄⠁⠄⡀⠂⡀⠄⠀⠂⠀⠀⠀⠈⠻⣮⣯⡻⣟⣟⣿⣽⡿⡎⡇⠂⣿⠀⠈
-⠀⡈⢀⠂⠠⠁⠠⠈⠀⠂⠐⢀⠐⠈⠀⡁⠐⠀⠀⠀⠘⣿⠟⠪⢞⣯⣿⡿⡰⢝⢠⡿⠀⠀   - Status -------------------------------------------
-⠠⠐⢀⠐⡀⠡⠐⠈⢀⠁⠌⡀⠐⢈⠠⠀⠄⠈⠄⠀⠀⠀⠀⠲⠆⠑⡿⣯⡎⡔⠀⠀⠀⠀   . Open.To: ............... Open-source collaboration
+⠀⡈⢀⠂⠠⠁⠠⠈⠀⠂⠐⢀⠐⠈⠀⡁⠐⠀⠀⠀⠘⣿⠟⠪⢞⣯⣿⡿⡰⢝⢠⡿⠀⠀
+⠠⠐⢀⠐⡀⠡⠐⠈⢀⠁⠌⡀⠐⢈⠠⠀⠄⠈⠄⠀⠀⠀⠀⠲⠆⠑⡿⣯⡎⡔⠀⠀⠀⠀
 ⠠⠈⠠⢀⠐⠠⠈⡀⠂⠨⢀⠐⢈⠀⠄⠂⠐⠀⠂⠀⠀⠀⠀⠀⠐⠂⠉⠇⡜⠀⠀⠀⠀⠀
 ⢀⠡⠈⠠⠀⠅⠂⠠⢁⠈⠠⢈⠠⠐⡀⠅⠈⠄⠈⠈⠀⠀⠀⠂⠀⢲⡮⠀⣀⠀⠀⠀⠀⠀
 </pre>
+</td>
+<td>
+<pre>
+chalana@sayuranga ------------------------------
+. Role: ............ Software Eng. Undergraduate
+. Uni: ............... University of Westminster
+. Host: .............................. Sri Lanka
+. IDE: ................................. VS Code
+&#8203;
+. Languages.Code: ..... JavaScript, Java, Python
+. Languages.Web: ..................... HTML, CSS
+. Frontend: ........... React, Next.js, Tailwind
+. Backend: ............................. Node.js
+. Database: ..................... MySQL, MongoDB
+. Tools: .................... Git, GitHub, Figma
+&#8203;
+. Learning: .................. React.js, Next.js
+&#8203;
+- Contact --------------------------------------
+. Portfolio: ...................... <a href="https://chalana.info">chalana.info</a>
+. LinkedIn: .................. <a href="https://www.linkedin.com/in/chalana-sayuranga-58bb4b2b4/">chalana-sayuranga</a>
+. Email: ............ <a href="mailto:sayurangachalana@gmail.com">sayurangachalana@gmail.com</a>
+&#8203;
+- Status ---------------------------------------
+. Open.To: ........... Open-source collaboration
+</pre>
+</td>
+</tr>
+</table>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chalana05/chalana05/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/chalana05/chalana05/output/snake.svg" alt="Contribution snake animation" />
-  </picture>
-</div>
